@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+    <!-- Links -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <!-- Content -->
+  <body>
+    <div class="container">
+      <div class="content">
+        <div class="inner_content">
+          <h1>Todo List</h1>
+          <div class="inout_container">
+            <input type="text" id="Task_input" placeholder="Add Your Task" />
+            <button id="add_Task" type="submit">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="dropdown_menu">
+            <ul id="Task_DropDown"></ul>
+          </div>
+          <p class="remainig_task_p">
+            Your Remaining Task: <span id="remainig_task">0</span>
+          </p>
+        </div>
+      </div>
+    </div>
+    <script src="script.js" defer></script>
+  </body>
+</html>
